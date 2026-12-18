@@ -10,7 +10,7 @@ Progettato per essere leggero, immediato e compatibile con i principali encoder 
 
 ## 📥 Download (Windows 64-bit)
 
-👉 **[Scarica l'ultima versione (v1.2.1) da GitHub Releases](https://github.com)**
+👉 **[Scarica l'ultima versione (v1.2.1) da GitHub Releases](https://github.com/Iurich/Dj-Radio-Broadcast/releases/tag/v1.2.1)**
 
 *(Scarica il file `.zip`, estrai il contenuto in una cartella e avvia `Setup_DjRadioBroadcast_v1.2.1.exe`).*
 
@@ -30,9 +30,9 @@ Poiché il software è distribuito gratuitamente in modo indipendente e non disp
 
 ## ✨ Caratteristiche principali
 
-* 🎛️ **Console di regia intuitiva**: Gestione rapida di deck, libreria musicale e controllo audio.
+* 🎛️ **Console di regia intuitiva**: Gestione rapida di deck, libreria musicale con controllo dei brani già trasmessi, libreria jingle con avvio rapido e controllo audio con normalizzazione e compressione voci totalmente automatizzata.
 * 🔊 **Motore audio integrato**: Include già `FFmpeg` preconfigurato, senza necessità di installazioni aggiuntive.
-* 📡 **Pronto per lo streaming**: Ideale da abbinare a software di trasmissione esterni come BUTT.
+* 📡 **Pronto per lo streaming**: Ideale per registrare programmi radio o da abbinare a software di trasmissione esterni come BUTT.
 * 🚀 **Installazione pulita**: Collegamento diretto nel menu Start e disinstallazione rapida dalle Impostazioni di Windows.
 
 ---

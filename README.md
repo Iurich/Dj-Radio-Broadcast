@@ -34,6 +34,7 @@ Poiché il software è distribuito gratuitamente in modo indipendente e non disp
 * 🔊 **Motore audio integrato**: Include già `FFmpeg` preconfigurato, senza necessità di installazioni aggiuntive.
 * 📡 **Pronto per lo streaming**: Ideale per registrare programmi radio o da abbinare a software di trasmissione esterni come BUTT.
 * 🚀 **Installazione pulita**: Collegamento diretto nel menu Start e disinstallazione rapida dalle Impostazioni di Windows.
+* ATTENZIONE: fino alla versione 2 non ci sarà supporto per driver ASIO.
 
 ---
 

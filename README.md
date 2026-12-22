@@ -10,7 +10,7 @@ Progettato per essere leggero, immediato e compatibile con i principali encoder 
 
 ## 📥 Download (Windows 64-bit)
 
- **[Scarica l'ultima versione (v1.2.2) da GitHub Releases](https://github.com)**
+ **[Scarica l'ultima versione (v1.2.2) da GitHub Releases](https://github.com/Iurich/Dj-Radio-Broadcast/releases/tag/v.1.2.2)**
 
 *(Scarica il file `.zip`, estrai il contenuto in una cartella e avvia `Setup_DjRadioBroadcast_v1.2.2.exe`).*
 
